@@ -1,0 +1,5 @@
+[
+  {"id": "PKG-03", "milestones": ["packed", "delivered"]},
+  {"id": "PKG-01", "milestones": ["packed", "shipped", "delivered"]},
+  {"id": "PKG-02", "milestones": ["packed"]}
+]
